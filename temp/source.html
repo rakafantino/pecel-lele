@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu - Pecel Lele Barokah</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Crete+Round:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#f20d0d",
+                "background-light": "#f8f5f5",
+                "background-dark": "#221010",
+                "banner-yellow": "#fff129", 
+                "banner-green": "#006400",
+                "banner-orange": "#ff8c00",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"],
+                "serif": ["Crete Round", "serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+              boxShadow: {
+                "hard": "4px 4px 0px 0px rgba(0,0,0,1)",
+                "hard-sm": "2px 2px 0px 0px rgba(0,0,0,1)",
+                "hard-yellow": "4px 4px 0px 0px #fff129",
+              }
+            },
+          },
+        }
+    </script>
+<style>.text-stroke-title {
+    -webkit-text-stroke: 2px black;
+    text-shadow: 4px 4px 0 #ffe500;}
+.text-stroke-sm {
+    -webkit-text-stroke: 1px black;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.1)
+    }
+.text-stroke-white {
+    -webkit-text-stroke: 1px black;
+    text-shadow: 2px 2px 0 white
+    }
+.banner-border {
+    border: 4px solid #006400
+    }.bg-cloth-pattern {
+    background-color: #fff129;
+    background-image: radial-gradient(#d4c825 1.5px, transparent 1.5px);
+    background-size: 24px 24px
+    }
+.nav-item:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px
+    }
+.decorative-bg {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDdqfD9aUOrQd1OM8YrXoUokwtjDW-0PpPQl51K9oOSJwUZ7UonSUmgf1AbqwQANxvgCFGjHRCIUo5qpkvBD2Ww2BNWdzbt8oiUZXnU-rab5P-LRVaTbNfgWwUPfbVAMWeksStCWPzCOHyY5hfN_PrtTV-XAmN7IVrhfvbgocOijW--bX_TDNfF7Cq-ykZ9PFyLJnuhhkStD4nl_DqvRA7JUwenQPFyonAXV2prm3t5j3_b5VHqhP7p1utpXdt4hmeBf-ckxGuZaOD9)
+    }</style>
+</head>
+<body class="bg-cloth-pattern font-display antialiased overflow-x-hidden border-x-8 border-banner-green min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 bg-banner-green text-white border-b-4 border-white shadow-hard">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-yellow-300">dining</span>
+<h2 class="text-white text-xl font-black uppercase tracking-wider shadow-sm">Pecel Lele Barokah</h2>
+</div>
+<div class="flex items-center gap-8 hidden md:flex">
+<nav class="flex gap-6">
+<a class="text-white text-sm font-bold uppercase tracking-widest nav-item" href="#">Home</a>
+<a class="text-yellow-300 text-sm font-bold uppercase tracking-widest nav-item border-b-2 border-yellow-300" href="#">Menu</a>
+<a class="text-white text-sm font-bold uppercase tracking-widest nav-item" href="#">Lokasi</a>
+<a class="text-white text-sm font-bold uppercase tracking-widest nav-item" href="#">Kata Mereka</a>
+</nav>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary text-white text-sm font-black uppercase tracking-wider border-2 border-white shadow-hard-sm hover:translate-y-0.5 hover:shadow-none transition-all">
+<span>Pesan</span>
+</button>
+</div>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<div class="layout-container flex h-full grow flex-col relative">
+<div class="absolute top-20 left-10 text-primary opacity-20 transform -rotate-12 pointer-events-none hidden lg:block">
+<span class="material-symbols-outlined text-9xl">local_fire_department</span>
+</div>
+<div class="absolute top-40 right-20 text-green-700 opacity-20 transform rotate-45 pointer-events-none hidden lg:block">
+<span class="material-symbols-outlined text-9xl">nutrition</span>
+</div>
+<div class="absolute bottom-1/3 left-20 text-banner-orange opacity-20 transform rotate-12 pointer-events-none hidden lg:block">
+<span class="material-symbols-outlined text-8xl">local_pizza</span>
+</div>
+<div class="px-4 md:px-10 lg:px-20 py-10 flex flex-col items-center">
+<div class="text-center mb-12 relative z-10">
+<span class="bg-white/80 border-2 border-black px-4 py-1 rounded-full text-banner-green font-black uppercase text-xs tracking-widest mb-4 inline-block shadow-hard-sm">
+                    Warung Kaki Lima Rasa Bintang Lima
+                </span>
+<h1 class="text-6xl md:text-8xl font-serif font-black text-primary tracking-tight text-stroke-title transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+                    DAFTAR MENU
+                </h1>
+<div class="h-2 w-32 bg-black mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="w-full max-w-[1200px] space-y-16">
+<section>
+<div class="flex items-center gap-4 mb-8">
+<div class="bg-primary text-white p-2 border-2 border-black shadow-hard-sm rounded-lg rotate-2">
+<span class="material-symbols-outlined text-3xl">skillet</span>
+</div>
+<h2 class="text-4xl font-black uppercase text-black" style="-webkit-text-stroke: 1px white;">Lauk Goreng</h2>
+<div class="h-1 bg-black flex-grow ml-4 rounded-full opacity-20"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white p-4 rounded-xl border-4 border-black shadow-hard relative group hover:-translate-y-1 transition-all">
+<div class="absolute -top-3 -right-3 bg-primary text-white font-black text-lg px-3 py-1 rounded border-2 border-black rotate-3 shadow-sm z-10">
+                                15rb
+                            </div>
+<div class="overflow-hidden rounded-lg border-2 border-slate-200 mb-4 bg-slate-100">
+<div class="w-full aspect-[4/3] bg-cover bg-center group-hover:scale-110 transition-transform duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhRDVGiLS233ACQBR2iTj7ro-lmnGSivNt4Gu-SXMCw24jov-ovrPSJQe9VTBtrP-KIkmafMTtfTR2t34Hym50VDTIUKpwchhkws2vjHOYcuS-2JJfVMqYGJ31Zs-2OAMNvc5osUZIJ8RGVX_1ZY9A-aYWhjd3pbuQc296t9nkJ6YGbZ3mR2oCFeiXyGLmCj76KL6sl0vpAJtl3mYjduhbDDsY6eawGKZweJ4NUK1SsmGiN9hUiWjG-xnWBKiijjaQ7k4SRHAtpcSw');"></div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-black uppercase text-black">Pecel Lele</h3>
+<p class="text-slate-600 text-sm font-medium line-clamp-2">Lele goreng kering disajikan dengan sambal terasi khas Lamongan, lalapan segar (timun, kemangi, kol).</p>
+<button class="mt-2 w-full py-2 bg-banner-orange text-white font-bold uppercase rounded border-2 border-black shadow-sm hover:bg-orange-600 active:translate-y-0.5 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span>Tambah</span>
+<span class="material-symbols-outlined text-sm">add_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border-4 border-black shadow-hard relative group hover:-translate-y-1 transition-all">
+<div class="absolute -top-3 -right-3 bg-primary text-white font-black text-lg px-3 py-1 rounded border-2 border-black rotate-3 shadow-sm z-10">
+                                20rb
+                            </div>
+<div class="overflow-hidden rounded-lg border-2 border-slate-200 mb-4 bg-slate-100">
+<div class="w-full aspect-[4/3] bg-cover bg-center group-hover:scale-110 transition-transform duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB39oIVYc52_GVNBFVoHvXmqAOR8DylyRwtxilM7qU4jpiRsAWjLGi7ti2aBjMUXdLrctOXAYA6_n0RexwIBfvBpJ21C0NivGpDgVDvxoeR_PKZ1FbNC47GRvmeiuN9BZXd5_WPMLsdd7FsChzLY--laeTvN1E5PjzUqub1Tt9xECMBR_VAwLN9bWI3ZWPQ0dd8tdeIhNidpu67bfPSSevw5KNuRsMohWRfCAZ_Nc1QRKX6CTMyllqge24F1ASO-kUysJf2daYW1baO');"></div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-black uppercase text-black">Ayam Penyet</h3>
+<p class="text-slate-600 text-sm font-medium line-clamp-2">Ayam goreng bumbu kuning yang dipenyet dengan sambal bawang super pedas. Gurih nampol!</p>
+<button class="mt-2 w-full py-2 bg-banner-orange text-white font-bold uppercase rounded border-2 border-black shadow-sm hover:bg-orange-600 active:translate-y-0.5 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span>Tambah</span>
+<span class="material-symbols-outlined text-sm">add_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border-4 border-black shadow-hard relative group hover:-translate-y-1 transition-all">
+<div class="absolute -top-3 -right-3 bg-primary text-white font-black text-lg px-3 py-1 rounded border-2 border-black rotate-3 shadow-sm z-10">
+                                30rb
+                            </div>
+<div class="overflow-hidden rounded-lg border-2 border-slate-200 mb-4 bg-slate-100">
+<div class="w-full aspect-[4/3] bg-cover bg-center group-hover:scale-110 transition-transform duration-500" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBN1BmXymFK75vHzySoGX8x6fdM3qt53kcrAD_H7WndDXby8LAVl4j9C997nfWM2oRt-3hvinO-N-Mt02pwP4D1ZdSFJXPHZZ4DF3Y0Cz96xwioqAVeCONC5GDIlr-fdHO4lsldcsDFaao9qS55OxKlikwSQRZZkEwIOOZFeS9cO4znQ7RRbSnmZOvyMs7Iniy0UaO57wa9nDN7nevR1gp6QDqzcSeUOO_CbEM5c6EiXz8grcuizE2zv2ba8EoKqL93-KDU_fd8VC_c');"></div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-black uppercase text-black">Bebek Goreng</h3>
+<p class="text-slate-600 text-sm font-medium line-clamp-2">Bebek muda pilihan dengan bumbu rempah hitam Madura. Empuk, tidak amis, dan kaya rasa.</p>
+<button class="mt-2 w-full py-2 bg-banner-orange text-white font-bold uppercase rounded border-2 border-black shadow-sm hover:bg-orange-600 active:translate-y-0.5 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span>Tambah</span>
+<span class="material-symbols-outlined text-sm">add_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border-4 border-black shadow-hard relative group hover:-translate-y-1 transition-all">
+<div class="absolute -top-3 -right-3 bg-primary text-white font-black text-lg px-3 py-1 rounded border-2 border-black rotate-3 shadow-sm z-10">
+                                12rb
+                            </div>
+<div class="overflow-hidden rounded-lg border-2 border-slate-200 mb-4 bg-slate-100 relative">
+<div class="w-full aspect-[4/3] bg-slate-200 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-5xl">egg_alt</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-black uppercase text-black">Telur Dadar Crispy</h3>
+<p class="text-slate-600 text-sm font-medium line-clamp-2">Telur dadar digoreng kering keriting, renyah di luar lembut di dalam. Cocok buat tanggal tua.</p>
+<button class="mt-2 w-full py-2 bg-banner-orange text-white font-bold uppercase rounded border-2 border-black shadow-sm hover:bg-orange-600 active:translate-y-0.5 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span>Tambah</span>
+<span class="material-symbols-outlined text-sm">add_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border-4 border-black shadow-hard relative group hover:-translate-y-1 transition-all">
+<div class="absolute -top-3 -right-3 bg-primary text-white font-black text-lg px-3 py-1 rounded border-2 border-black rotate-3 shadow-sm z-10">
+                                18rb
+                            </div>
+<div class="overflow-hidden rounded-lg border-2 border-slate-200 mb-4 bg-slate-100 relative">
+<div class="w-full aspect-[4/3] bg-slate-200 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-5xl">set_meal</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-black uppercase text-black">Ikan Nila Goreng</h3>
+<p class="text-slate-600 text-sm font-medium line-clamp-2">Ikan nila segar goreng kering, disajikan dengan sambal kecap atau sambal terasi.</p>
+<button class="mt-2 w-full py-2 bg-banner-orange text-white font-bold uppercase rounded border-2 border-black shadow-sm hover:bg-orange-600 active:translate-y-0.5 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span>Tambah</span>
+<span class="material-symbols-outlined text-sm">add_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl border-4 border-black shadow-hard relative group hover:-translate-y-1 transition-all">
+<div class="absolute -top-3 -right-3 bg-primary text-white font-black text-lg px-3 py-1 rounded border-2 border-black rotate-3 shadow-sm z-10">
+                                5rb
+                            </div>
+<div class="overflow-hidden rounded-lg border-2 border-slate-200 mb-4 bg-slate-100 relative">
+<div class="w-full aspect-[4/3] bg-slate-200 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-5xl">bakery_dining</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-black uppercase text-black">Tahu / Tempe (2pcs)</h3>
+<p class="text-slate-600 text-sm font-medium line-clamp-2">Tahu dan tempe goreng bumbu ketumbar, pelengkap wajib makan pecel lele.</p>
+<button class="mt-2 w-full py-2 bg-banner-orange text-white font-bold uppercase rounded border-2 border-black shadow-sm hover:bg-orange-600 active:translate-y-0.5 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span>Tambah</span>
+<span class="material-symbols-outlined text-sm">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<div class="bg-primary text-white p-2 border-2 border-black shadow-hard-sm rounded-lg -rotate-2">
+<span class="material-symbols-outlined text-3xl">local_fire_department</span>
+</div>
+<h2 class="text-4xl font-black uppercase text-black" style="-webkit-text-stroke: 1px white;">Sambal &amp; Extra</h2>
+<div class="h-1 bg-black flex-grow ml-4 rounded-full opacity-20"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm hover:shadow-hard-sm transition-all flex flex-col h-full">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-black text-lg text-banner-green">Sambal Terasi</h3>
+<span class="bg-red-100 text-primary px-2 py-0.5 rounded border border-red-200 text-xs font-bold">Gratis</span>
+</div>
+<p class="text-slate-600 text-xs mb-3 flex-grow">Sambal khas lamongan dengan terasi pilihan. Pedas manis gurih.</p>
+<button class="w-full py-1.5 bg-slate-100 text-slate-800 font-bold text-sm uppercase rounded border border-slate-300 hover:bg-slate-200">Tambah Porsi</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm hover:shadow-hard-sm transition-all flex flex-col h-full">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-black text-lg text-banner-green">Sambal Bawang</h3>
+<span class="bg-primary text-white px-2 py-0.5 rounded border border-black text-xs font-bold">3rb</span>
+</div>
+<p class="text-slate-600 text-xs mb-3 flex-grow">Cabai rawit merah dan bawang putih diulek kasar siram minyak panas.</p>
+<button class="w-full py-1.5 bg-banner-orange text-white font-bold text-sm uppercase rounded border border-black shadow-sm hover:bg-orange-600">Tambah</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm hover:shadow-hard-sm transition-all flex flex-col h-full">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-black text-lg text-banner-green">Kol Goreng</h3>
+<span class="bg-primary text-white px-2 py-0.5 rounded border border-black text-xs font-bold">5rb</span>
+</div>
+<p class="text-slate-600 text-xs mb-3 flex-grow">Kol digoreng garing, rasanya manis dan renyah. Best seller!</p>
+<button class="w-full py-1.5 bg-banner-orange text-white font-bold text-sm uppercase rounded border border-black shadow-sm hover:bg-orange-600">Tambah</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm hover:shadow-hard-sm transition-all flex flex-col h-full">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-black text-lg text-banner-green">Nasi Uduk</h3>
+<span class="bg-primary text-white px-2 py-0.5 rounded border border-black text-xs font-bold">6rb</span>
+</div>
+<p class="text-slate-600 text-xs mb-3 flex-grow">Nasi gurih dimasak dengan santan dan rempah, taburan bawang goreng.</p>
+<button class="w-full py-1.5 bg-banner-orange text-white font-bold text-sm uppercase rounded border border-black shadow-sm hover:bg-orange-600">Tambah</button>
+</div>
+</div>
+</section>
+<section class="pb-20">
+<div class="flex items-center gap-4 mb-8">
+<div class="bg-primary text-white p-2 border-2 border-black shadow-hard-sm rounded-lg rotate-2">
+<span class="material-symbols-outlined text-3xl">local_bar</span>
+</div>
+<h2 class="text-4xl font-black uppercase text-black" style="-webkit-text-stroke: 1px white;">Minuman Segar</h2>
+<div class="h-1 bg-black flex-grow ml-4 rounded-full opacity-20"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm text-center">
+<div class="w-full aspect-square bg-orange-100 rounded-lg mb-2 flex items-center justify-center border border-orange-200">
+<span class="material-symbols-outlined text-4xl text-orange-400">local_drink</span>
+</div>
+<h3 class="font-bold text-base leading-tight mb-1">Es Teh Manis</h3>
+<p class="text-primary font-black text-sm">5rb</p>
+<button class="mt-2 w-full py-1 text-xs bg-banner-orange text-white font-bold rounded border border-black hover:bg-orange-600">Tambah</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm text-center">
+<div class="w-full aspect-square bg-yellow-100 rounded-lg mb-2 flex items-center justify-center border border-yellow-200">
+<span class="material-symbols-outlined text-4xl text-yellow-500">water_drop</span>
+</div>
+<h3 class="font-bold text-base leading-tight mb-1">Es Jeruk</h3>
+<p class="text-primary font-black text-sm">7rb</p>
+<button class="mt-2 w-full py-1 text-xs bg-banner-orange text-white font-bold rounded border border-black hover:bg-orange-600">Tambah</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm text-center">
+<div class="w-full aspect-square bg-red-100 rounded-lg mb-2 flex items-center justify-center border border-red-200">
+<span class="material-symbols-outlined text-4xl text-red-400">favorite</span>
+</div>
+<h3 class="font-bold text-base leading-tight mb-1">Es Soda Gembira</h3>
+<p class="text-primary font-black text-sm">12rb</p>
+<button class="mt-2 w-full py-1 text-xs bg-banner-orange text-white font-bold rounded border border-black hover:bg-orange-600">Tambah</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm text-center">
+<div class="w-full aspect-square bg-green-100 rounded-lg mb-2 flex items-center justify-center border border-green-200">
+<span class="material-symbols-outlined text-4xl text-green-500">emoji_nature</span>
+</div>
+<h3 class="font-bold text-base leading-tight mb-1">Jus Alpukat</h3>
+<p class="text-primary font-black text-sm">15rb</p>
+<button class="mt-2 w-full py-1 text-xs bg-banner-orange text-white font-bold rounded border border-black hover:bg-orange-600">Tambah</button>
+</div>
+<div class="bg-white p-3 rounded-lg border-2 border-black shadow-sm text-center">
+<div class="w-full aspect-square bg-blue-100 rounded-lg mb-2 flex items-center justify-center border border-blue-200">
+<span class="material-symbols-outlined text-4xl text-blue-400">water_bottle</span>
+</div>
+<h3 class="font-bold text-base leading-tight mb-1">Air Mineral</h3>
+<p class="text-primary font-black text-sm">4rb</p>
+<button class="mt-2 w-full py-1 text-xs bg-banner-orange text-white font-bold rounded border border-black hover:bg-orange-600">Tambah</button>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="fixed bottom-6 left-0 right-0 px-4 md:hidden z-40">
+<button class="w-full h-14 bg-banner-green text-white font-black uppercase rounded-lg shadow-hard border-2 border-white flex items-center justify-between px-6">
+<span class="flex flex-col items-start leading-none">
+<span class="text-[10px] font-medium opacity-80">Total Pesanan</span>
+<span class="text-lg">Rp 0</span>
+</span>
+<div class="flex items-center gap-2">
+<span>Lihat Pesanan</span>
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+</button>
+</div>
+</div>
+<footer class="bg-banner-green text-white py-10 border-t-4 border-white z-20 relative" id="lokasi">
+<div class="max-w-[1080px] mx-auto px-4 md:px-10 flex flex-col md:flex-row gap-8 justify-between">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl text-yellow-300">dining</span>
+<h2 class="text-xl font-black uppercase">Pecel Lele Barokah</h2>
+</div>
+<p class="text-white/80 text-sm">
+                        Kami menyajikan pecel lele dan ayam goreng dengan resep warisan keluarga sejak 1998. Halal, Enak, Murah!
+                    </p>
+<div class="flex gap-4 mt-2">
+<a class="text-white hover:text-yellow-300" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-white hover:text-yellow-300" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h3 class="text-lg font-bold uppercase text-yellow-300 border-b border-white/20 pb-2">Jam Buka</h3>
+<ul class="text-sm space-y-2">
+<li class="flex justify-between w-48"><span>Senin - Sabtu:</span> <span>17:00 - 23:00</span></li>
+<li class="flex justify-between w-48"><span>Minggu:</span> <span>Libur</span></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h3 class="text-lg font-bold uppercase text-yellow-300 border-b border-white/20 pb-2">Kontak &amp; Lokasi</h3>
+<div class="flex gap-2 items-start text-sm">
+<span class="material-symbols-outlined text-base mt-0.5">location_on</span>
+<p>Jl. Raya Kebon Jeruk No. 25,<br/>Jakarta Barat</p>
+</div>
+<div class="flex gap-2 items-center text-sm">
+<span class="material-symbols-outlined text-base">call</span>
+<p>0812-3456-7890</p>
+</div>
+</div>
+</div>
+<div class="text-center text-xs text-white/50 mt-10 pt-4 border-t border-white/10">
+                © 2024 Pecel Lele Barokah. All rights reserved.
+            </div>
+</footer>
+
+</body></html>
