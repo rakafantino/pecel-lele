@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# ignore DESIGN.md
+DESIGN.md
+
+# ignore .agent folder and its content
+.agent/
+
